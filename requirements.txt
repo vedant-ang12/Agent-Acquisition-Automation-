@@ -1,0 +1,4 @@
+ddgs
+dnspython
+phonenumbers
+playwright
