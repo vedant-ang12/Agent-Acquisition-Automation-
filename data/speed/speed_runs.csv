@@ -1,0 +1,5 @@
+date,time,run_id,machine,city,target,found,run_seconds,seconds_per_lead,search_s,download_s,rules_s,result
+2026-12-28,18:54:40,20261228-185326,AngelPortal,Mumbai,5,5,73.6,14.7,6.0,85.8,1.9,Target reached
+2026-12-28,19:29:56,20261228-192924,AngelPortal,Delhi,5,5,32.4,6.5,5.3,35.9,1.4,Target reached
+2026-12-28,19:33:48,20261228-193201,AngelPortal,India,5,5,106.3,21.3,12.0,90.4,1.2,Target reached
+2026-12-28,19:48:20,20261228-194746,AngelPortal,Pune,5,5,34.0,6.8,6.6,28.6,0.9,Target reached
